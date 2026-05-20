@@ -10,6 +10,11 @@ import lombok.*;
 @Builder
 public class TaskDto {
 
+    private int id;
+    private String title;
+    private String shortDesc;
+    private  String category;
+
     public int getId() {
         return id;
     }
@@ -26,12 +31,9 @@ public class TaskDto {
         return category;
     }
 
-    private int id;
-    private String title;
-    private String shortDesc;
     //update only:
     @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
-    private  String category;
+
 
     public void setId(int l) {
         this.id=l;
